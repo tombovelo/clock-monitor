@@ -1,0 +1,90 @@
+// Variables
+$primary-color: #2c3e50;
+$secondary-color: #3498db;
+$text-color: #ecf0f1;
+$button-hover: #2980b9;
+
+// Base Styles
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: $primary-color;
+  color: $text-color;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.pomodoro-clock {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+  #timer-label {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  #time-left {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 1rem 0;
+  }
+}
+
+.length-controls {
+  display: flex;
+  justify-content: space-around;
+  margin: 2rem 0;
+
+  .break-control, .session-control {
+    h2 {
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    button {
+      background: $secondary-color;
+      border: none;
+      color: white;
+      padding: 0.5rem 1rem;
+      margin: 0 0.5rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+
+      &:hover {
+        background: $button-hover;
+      }
+    }
+
+    span {
+      font-size: 1.5rem;
+      display: inline-block;
+      min-width: 2rem;
+    }
+  }
+}
+
+.timer-controls {
+  margin-top: 1.5rem;
+
+  button {
+    background: $secondary-color;
+    border: none;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    margin: 0 0.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+
+    &:hover {
+      background: $button-hover;
+    }
+  }
+}
